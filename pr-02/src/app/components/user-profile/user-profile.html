@@ -1,0 +1,20 @@
+<div class="profile-card">
+  <h2>{{ user.name }}</h2>
+
+  <p><strong>ID:</strong> {{ user.id }}</p>
+  <p><strong>Status:</strong> {{ user.status }}</p>
+
+  <div class="address">
+    <p><strong>City:</strong> {{ user.address.city }}</p>
+    <p><strong>Street:</strong> {{ user.address.street }}</p>
+  </div>
+
+  <div class="hobbies">
+    <p><strong>Hobbies ({{ getHobbiesCount() }}):</strong></p>
+    <ul>
+      <li *ngFor="let hobby of user.hobbies">
+        {{ hobby }}
+      </li>
+    </ul>
+  </div>
+</div>

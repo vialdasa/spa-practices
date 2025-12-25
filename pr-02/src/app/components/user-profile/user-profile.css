@@ -1,0 +1,26 @@
+.profile-card {
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f5f5f5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.profile-card h2 {
+  margin-bottom: 10px;
+}
+
+.address,
+.hobbies {
+  margin-top: 15px;
+}
+
+.hobbies ul {
+  padding-left: 20px;
+}
+
+.hobbies li {
+  margin-bottom: 5px;
+}
